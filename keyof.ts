@@ -1,0 +1,1 @@
+function pegarPreco<T, K extends keyof T>
