@@ -4,6 +4,7 @@
   "description": "",
   "main": "greeter.ts",
   "scripts": {
+    "build": "tsc -p tsconfig.build.json",
     "start": "node greeter.ts",
     "dev": "nodemon --exec ts-node/esm greeter.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -14,6 +15,10 @@
   "type": "commonjs",
   "devDependencies": {
     "@types/node": "^25.6.0",
-    "typescript": "^6.0.3"
+    "tsx": "^4.21.1",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "reflect-metadata": "^0.2.2"
   }
 }
